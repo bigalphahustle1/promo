@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#e2e2e2",
+                    "on-tertiary-container": "#40ba55",
+                    "on-tertiary-fixed-variant": "#00531a",
+                    "surface-variant": "#353535",
+                    "on-primary-fixed": "#000d60",
+                    "outline-variant": "#454653",
+                    "surface-dim": "#131313",
+                    "on-tertiary-fixed": "#002106",
+                    "primary-fixed-dim": "#bcc3ff",
+                    "surface-container-highest": "#353535",
+                    "outline": "#8f8f9f",
+                    "surface-bright": "#393939",
+                    "primary": "#bcc3ff",
+                    "error-container": "#93000a",
+                    "tertiary": "#66df75",
+                    "surface-container-low": "#1b1b1b",
+                    "tertiary-container": "#004414",
+                    "on-error": "#690005",
+                    "secondary-container": "#e60012",
+                    "on-background": "#e2e2e2",
+                    "on-primary-fixed-variant": "#2638ad",
+                    "on-secondary-container": "#fff6f5",
+                    "surface-container": "#1f1f1f",
+                    "secondary-fixed": "#ffdad5",
+                    "on-tertiary": "#00390f",
+                    "on-primary-container": "#8f9cff",
+                    "on-surface-variant": "#c5c5d5",
+                    "tertiary-fixed-dim": "#66df75",
+                    "primary-fixed": "#dfe0ff",
+                    "background": "#131313",
+                    "on-secondary-fixed": "#410001",
+                    "inverse-primary": "#4152c5",
+                    "secondary-fixed-dim": "#ffb4aa",
+                    "on-secondary-fixed-variant": "#930007",
+                    "surface": "#131313",
+                    "on-surface": "#e2e2e2",
+                    "surface-tint": "#bcc3ff",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary-container": "#1428a0",
+                    "tertiary-fixed": "#83fc8e",
+                    "surface-container-high": "#2a2a2a",
+                    "inverse-on-surface": "#303030",
+                    "on-primary": "#011a97",
+                    "error": "#ffb4ab",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary": "#690003",
+                    "secondary": "#ffb4aa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #1428a0 0%, #131313 100%);
+        }
+        .glass-card {
+            background: rgba(53, 53, 53, 0.6);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- Urgency Top Bar -->
+<div class="bg-secondary-container text-white py-2 px-4 text-center sticky top-0 z-[60] shadow-lg">
+<p class="font-headline font-bold text-sm tracking-tight flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">warning</span>
+            &gt; ATENÇÃO: Esta oferta expira em: <span class="font-mono bg-black/20 px-2 rounded">02:00</span>
+</p>
+</div>
+<!-- Top Navigation (Shared Component Integration) -->
+<header class="fixed top-10 w-full z-50 bg-[#131313]/60 backdrop-blur-xl flex justify-between items-center px-6 py-4 max-w-full">
+<div class="text-xl font-black text-[#bcc3ff] tracking-tight font-['Plus_Jakarta_Sans'] uppercase">
+            SAMSUNG GALAXY S25
+        </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#bcc3ff] border-b-2 border-[#bcc3ff] pb-1 font-['Plus_Jakarta_Sans'] tracking-tighter uppercase font-bold text-sm" href="#">Specs</a>
+<a class="text-white/60 hover:text-white font-['Plus_Jakarta_Sans'] tracking-tighter uppercase font-bold text-sm transition-colors" href="#">Rules</a>
+<a class="text-white/60 hover:text-white font-['Plus_Jakarta_Sans'] tracking-tighter uppercase font-bold text-sm transition-colors" href="#">Privacy</a>
+</nav>
+<div class="text-[#bcc3ff] font-['Plus_Jakarta_Sans'] font-bold tracking-tighter">
+            00:00:00
+        </div>
+</header>
+<main class="relative overflow-hidden pt-24">
+<!-- Hero Section -->
+<section class="kinetic-gradient min-h-[819px] flex flex-col items-center justify-center px-6 py-20 relative">
+<div class="max-w-7xl w-full grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10 order-2 lg:order-1">
+<span class="inline-block bg-primary-container text-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6">Exclusivo Brasil</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-white leading-[0.95] tracking-tighter mb-6">
+                        Parabéns!<br/><span class="text-primary">Você foi selecionado!</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-xl mb-8 leading-relaxed">
+                        Como parte do nosso programa de fidelidade no Brasil, você tem a chance de ganhar o novo Samsung Galaxy S25. Responda a 3 perguntas rápidas para continuar.
+                    </p>
+<div class="flex items-center gap-4 text-sm font-medium text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Promoção Verificada Samsung Brasil</span>
+</div>
+</div>
+<div class="relative order-1 lg:order-2 flex justify-center">
+<div class="absolute -inset-10 bg-primary/20 blur-[120px] rounded-full"></div>
+<img alt="New Samsung Galaxy S25 model" class="relative z-10 w-full max-w-lg drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)] transform rotate-6 hover:rotate-0 transition-transform duration-700" data-alt="Modern smartphone floating in a high-tech dark studio with blue neon rim lighting and sleek metallic reflections on black background" src="https://lh3.googleusercontent.com/aida/ADBb0ug7tL0Mrcm9coYl0xnNUe6OiLN6I8C48QigDuebgwxPQgb0-FtEybmR-VAYfkMO63jbVUVXXUP6ft6G03rK2prL27RQMWTkGI5uEV_3luh_URGLHvm_ReGEE1sIjaKi8cHPmi3-KbmxetmfgbX2x0yWJzcf4CLnIR_ORPKpCLkYQSkqe_ooLhpwi0Oveitht3i0Xa7EAXXnS385xb6OGhxsZ0JKYufBPRoBDs6ah0VWVq9CcdiEGilJkyE_cuzF1yqXI657QEVe5g"/>
+</div>
+</div>
+</section>
+<!-- Survey Section -->
+<section class="bg-surface-container-low py-24 px-6">
+<div class="max-w-3xl mx-auto">
+<div class="glass-card p-8 md:p-12 rounded-3xl border border-white/5 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-primary"></div>
+<!-- Progress Header -->
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline text-3xl font-bold text-white mb-2">Questionário</h2>
+<p class="text-on-surface-variant">Rápido e fácil: leva menos de 1 minuto.</p>
+</div>
+<div class="text-right">
+<span class="text-primary font-headline font-black text-4xl italic">33%</span>
+</div>
+</div>
+<!-- Question 1 -->
+<div class="space-y-6 mb-16">
+<div class="flex gap-4 items-start">
+<span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">1</span>
+<h3 class="font-headline text-xl font-bold text-white">Você reside atualmente no Brasil?</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary py-4 rounded-xl font-bold transition-all duration-300 transform active:scale-95 border border-white/5">SIM</button>
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary py-4 rounded-xl font-bold transition-all duration-300 transform active:scale-95 border border-white/5">NÃO</button>
+</div>
+</div>
+<!-- Question 2 -->
+<div class="space-y-6 mb-16 opacity-50 pointer-events-none">
+<div class="flex gap-4 items-start">
+<span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">2</span>
+<h3 class="font-headline text-xl font-bold text-white">Qual marca de smartphone você usa atualmente?</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<button class="bg-surface-container-high py-4 rounded-xl font-bold border border-white/5">SAMSUNG</button>
+<button class="bg-surface-container-high py-4 rounded-xl font-bold border border-white/5">APPLE</button>
+<button class="bg-surface-container-high py-4 rounded-xl font-bold border border-white/5">OUTRO</button>
+</div>
+</div>
+<!-- Question 3 -->
+<div class="space-y-6 opacity-50 pointer-events-none">
+<div class="flex gap-4 items-start">
+<span class="bg-primary/10 text-primary w-8 h-8 rounded-full flex items-center justify-center font-bold flex-shrink-0">3</span>
+<h3 class="font-headline text-xl font-bold text-white">Se você ganhar, qual cor você prefere?</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-surface-container-high flex flex-col items-center gap-3 py-6 rounded-xl font-bold border border-white/5">
+<div class="w-8 h-8 rounded-full bg-[#1c1c1c] border border-white/20"></div>
+                                PRETO FANTASMA
+                            </button>
+<button class="bg-surface-container-high flex flex-col items-center gap-3 py-6 rounded-xl font-bold border border-white/5">
+<div class="w-8 h-8 rounded-full bg-[#d9d9d9] border border-white/20"></div>
+                                PRATA
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Status Area -->
+<section class="bg-surface py-20 px-6">
+<div class="max-w-xl mx-auto space-y-4">
+<div class="flex items-center justify-between p-5 rounded-2xl bg-surface-container-highest border border-white/5">
+<span class="font-medium text-on-surface">Verificando estoque...</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-5 rounded-2xl bg-surface-container-highest border border-white/5">
+<span class="font-medium text-on-surface">Validando sua resposta...</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-5 rounded-2xl bg-tertiary/10 border border-tertiary/30">
+<span class="font-bold text-tertiary">Vaga disponível!</span>
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-surface-container-low py-24 px-6 text-center">
+<div class="max-w-2xl mx-auto">
+<h2 class="font-headline text-4xl md:text-5xl font-black text-white mb-6 tracking-tighter uppercase">TUDO PRONTO!</h2>
+<p class="text-on-surface-variant text-lg mb-12">
+                    Clique no botão abaixo na próxima página e insira seus dados para concluir sua participação. Você está a apenas um passo do seu novo Galaxy S25.
+                </p>
+<a class="group relative inline-flex items-center justify-center bg-tertiary text-on-tertiary px-10 py-6 rounded-xl font-headline font-extrabold text-xl tracking-tight transition-all duration-300 hover:scale-[1.02] active:scale-95 shadow-[0_0_40px_rgba(102,223,117,0.3)] hover:shadow-[0_0_60px_rgba(102,223,117,0.5)]" href="https://singingfiles.com/show.php?l=0&amp;u=1073998&amp;id=70079">
+<span class="relative z-10 flex items-center gap-3">
+                        [REIVINDICAR MEU S25 AGORA]
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</span>
+<div class="absolute inset-0 bg-gradient-to-t from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-xl"></div>
+</a>
+<div class="mt-12 flex flex-wrap justify-center gap-8 opacity-40 grayscale">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">security</span>
+<span class="text-xs font-bold uppercase tracking-widest">Conexão Segura SSL</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="text-xs font-bold uppercase tracking-widest">Proteção de Dados LGPD</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component Integration) -->
+<footer class="bg-[#1b1b1b] w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-['Inter'] text-sm text-white/40">
+            © 2024 Samsung Electronics Co., Ltd.
+        </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-white/40 hover:text-[#bcc3ff] font-['Inter'] text-sm transition-opacity duration-300" href="#">Terms of Service</a>
+<a class="text-white/40 hover:text-[#bcc3ff] font-['Inter'] text-sm transition-opacity duration-300" href="#">Privacy Policy</a>
+<a class="text-white/40 hover:text-[#bcc3ff] font-['Inter'] text-sm transition-opacity duration-300" href="#">Official Rules</a>
+<a class="text-white/40 hover:text-[#bcc3ff] font-['Inter'] text-sm transition-opacity duration-300" href="#">Contact Support</a>
+</div>
+</footer>
+<!-- Persistant Countdown Ticker -->
+<div class="fixed bottom-0 left-0 w-full bg-secondary-container text-white py-1 z-50 text-[10px] font-bold uppercase tracking-[0.2em] flex items-center justify-center overflow-hidden whitespace-nowrap">
+<div class="flex gap-12 animate-marquee">
+<span>ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS</span>
+<span>ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS • ÚLTIMAS UNIDADES DISPONÍVEIS</span>
+</div>
+</div>
+<style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+</body></html>
